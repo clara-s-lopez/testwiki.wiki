@@ -1,1 +1,1 @@
-custom footer
+custom footer :foot:
