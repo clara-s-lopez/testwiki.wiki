@@ -21,3 +21,6 @@ Inline: `code goes here`
 There is only [one more page](Page-2).
 
 *Tip: Replace spaces with hyphens in relative links.*
+
+## Can I create a relative link to another section?
+[Certainly](#Level-3).
