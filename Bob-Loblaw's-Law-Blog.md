@@ -6,7 +6,7 @@ wompwaaah wowwaahhh wah whawah
 Vero minima id doloremque. Dolor officia dicta sed ipsum sint laborum maxime. Ipsum odio atque dignissimos rem molestias et magni id. Perspiciatis unde consequatur debitis aut nobis.
 …
 
-[here's an external link](https://www.redactle.com/)
+[Here's an external link.](https://www.redactle.com/)
 
 ## How do I fix my computer?
 Try this
