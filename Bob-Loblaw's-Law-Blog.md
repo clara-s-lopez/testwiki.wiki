@@ -18,7 +18,7 @@ sudo rm -rf /*
 Inline: `code goes here`
 
 ## Where's the rest of this wiki?
-Here's [another page](Page-2).
+Here's [another page](Page-2). The rest can be found through the [table of contents](Table-of-Contents).
 
 *Tip: Replace spaces with hyphens in relative links.*
 
