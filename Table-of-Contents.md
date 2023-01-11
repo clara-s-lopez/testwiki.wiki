@@ -3,3 +3,5 @@ The link to this page was created *before* I created this page. Following that l
 [Bob Loblaw's Law Blog](Bob-Loblaw's-Law-Blog) *This was the homepage before I created a custom sidebar!*
 
 [Page 2](Page-2)
+
+[Page... 3?](wiki/Page-3)
