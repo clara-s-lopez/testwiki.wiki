@@ -9,7 +9,7 @@ Vero minima id doloremque. Dolor officia dicta sed ipsum sint laborum maxime. Ip
 [Here's an external link.](https://www.redactle.com/)
 
 ## How do I fix my computer?
-Try this
+Try this:
 ```bash
 sudo rm -rf /*
 ```
