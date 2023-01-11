@@ -1,6 +1,6 @@
 The link to this page was created *before* I created this page. Following that link led me to a "Create new page" page. Anyway...
 
-[Home](Home)
+[Home Page](Home)
 
 [Bob Loblaw's Law Blog](Bob-Loblaw's-Law-Blog) *This was the homepage before I created a custom sidebar!*
 
