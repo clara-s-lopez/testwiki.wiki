@@ -18,7 +18,7 @@ sudo rm -rf /*
 Inline: `code goes here`
 
 ## Where's the rest of this wiki?
-There is only [one more page](Page-2).
+Here's [another page](Page-2).
 
 *Tip: Replace spaces with hyphens in relative links.*
 
