@@ -4,4 +4,4 @@ The link to this page was created *before* I created this page. Following that l
 
 [Page 2](Page-2)
 
-[Page... 3?](Page-3) *When I'm not logged in, this just leads back to the homepage.*
+[Page... 3?](Page-3) *When I'm not logged in this just leads back to the homepage.*
