@@ -5,4 +5,4 @@
 
 ![Octocat](https://myoctocat.com/assets/images/base-octocat.svg) Note that images do not appear on their own line.
 
-[return home](Bob-Loblaw's-Law-Blog)
+[return home](Home)
