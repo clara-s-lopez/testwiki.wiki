@@ -22,5 +22,7 @@ Here's [another page](Page-2). The rest can be found through the [table of conte
 
 *Tip: Replace spaces with hyphens in relative links.*
 
+Oddly enough, these relative links don't show up correctly in the preview tab. Instead, they lead to Bob-Loblaw's-Law-Blog/link. They still work when you save the file, though.
+
 ## Can I create a relative link to another section?
 [Certainly](#Level-3).
